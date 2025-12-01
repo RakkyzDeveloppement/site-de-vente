@@ -1,0 +1,31 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0%;
+    margin: 0%;
+    background-image: url(./image/background.webp);
+}
+
+#principal {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+#titreprincipal {
+    font-size: 1.5rem;
+}
+
+#logo {
+    width: 4rem;
+    height: 4rem;
+}
+
+#logopanier {
+    width: 2rem;
+    height: 2rem;
+}
+
+#navmain {
+    display: flex;
+    justify-content: right;
+}
